@@ -1,7 +1,6 @@
 # **Driver Drowsiness Detection System**
 
 
-
 A real-time Driver Drowsiness Detection System built using Python, OpenCV, and Machine Learning.
 
 The system monitors the driver’s eyes, mouth, and head movements to detect signs of fatigue and trigger timely alerts, helping reduce road accidents caused by drowsy driving.
