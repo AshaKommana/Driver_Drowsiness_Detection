@@ -87,7 +87,7 @@ Clone the repo:
 
 
 
-git clone https://github.com/sowmya-budumuru/driver-drowsiness-detection.git
+git clone https://github.com/AshaKommana/Driver_Drowsiness_Detection.git
 
 cd driver-drowsiness-detection
 
